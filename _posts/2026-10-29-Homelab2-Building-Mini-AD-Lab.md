@@ -1,5 +1,5 @@
 ---
-title: " Home Lab 1 : Minimal Active Directory Setup on Debian "
+title: " Home Lab 2 : Minimal Active Directory Setup on Debian "
 date: 2026-10-29 00:00:00 +0000
 categories: [Home Lab ]
 tags: [Active Directory, Homelab]
