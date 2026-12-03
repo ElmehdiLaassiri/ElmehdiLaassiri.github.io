@@ -1,6 +1,6 @@
 ---
 title: " Home Lab 1 : Enumeration / AS-REP / Kerberoasting"
-date: 2026-11-30 00:00:00 +0000
+date: 2026-12-30 00:00:00 +0000
 categories: [Active Directory Pentesting]
 tags: [Active Directory, Homelab]
 ---
